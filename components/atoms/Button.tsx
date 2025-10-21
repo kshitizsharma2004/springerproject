@@ -1,16 +1,17 @@
-{
-"compilerOptions": {
-"target": "ES2022",
-"lib": ["DOM", "DOM.Iterable", "ESNext"],
-"allowJs": false,
-"skipLibCheck": true,
-"strict": true,
-"forceConsistentCasingInFileNames": true,
-"module": "ESNext",
-"moduleResolution": "Node",
-"jsx": "react-jsx",
-"baseUrl": "."
-},
-"include": ["next-env.d.ts", "**/*.ts", "**/*.tsx"],
-"exclude": ["node_modules"]
+import React from 'react';
+
+type ButtonProps = {
+  text: string;
+  onClick?: () => void;
+};
+
+export default function Button({ text, onClick }: ButtonProps) {
+  return (
+    <button
+      onClick={onClick}
+      className="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600"
+    >
+      {text}
+    </button>
+  );
 }
