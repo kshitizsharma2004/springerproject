@@ -1,0 +1,16 @@
+{
+"compilerOptions": {
+"target": "ES2022",
+"lib": ["DOM", "DOM.Iterable", "ESNext"],
+"allowJs": false,
+"skipLibCheck": true,
+"strict": true,
+"forceConsistentCasingInFileNames": true,
+"module": "ESNext",
+"moduleResolution": "Node",
+"jsx": "react-jsx",
+"baseUrl": "."
+},
+"include": ["next-env.d.ts", "**/*.ts", "**/*.tsx"],
+"exclude": ["node_modules"]
+}
